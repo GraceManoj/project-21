@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <title>JavaScript String Methods and Loops</title>
+    <style>
+        *{
+            font-size: large;
+            font-family:cursive;
+        }
+        h1{
+            color:darkorange;
+            font-style: italic;
+            font-size: larger;
+        }
+    </style>
+   </head>
+   <body>
+    <h1>Math.floor</h1>
+    <script>
+        var number = 4.25;
+        document.write("The rounded number is " + Math.floor(number))
+    </script>
+
+        <h1>Numbers from 1 to 10</h1>
+        <p id ="demo"></p>
+    <script>
+            var numbers=[1,2,3,4,5,6,7,8,9,10];
+            var num="";
+            var i;
+            for(i=0; i<numbers.length; i++) {
+            num += numbers[i] + "<br>";
+            }
+        document.getElementById("demo").innerHTML=num;
+    </script>
+   
+        <h1>Current Date</h1>
+    <script>
+        var date=new Date();
+        document.write("Today's date is " + date.getDate());
+    </script>
+
+   
+</html>
